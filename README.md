@@ -16,16 +16,16 @@
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=Linux&logoColor=white"> &nbsp
 <img src="https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=VMware&logoColor=white"> &nbsp
 <img src="https://img.shields.io/badge/terraform-%23623CE4.svg?&style=for-the-badge&logo=terraform&logoColor=white" /> &nbsp
-<img src="https://img.shields.io/badge/ansible-%23EE0000.svg?&style=for-the-badge&logo=ansible&logoColor=white" /></a> &nbsp
 </br>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=Python&logoColor=white"> &nbsp
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=Node.js&logoColor=white"> &nbsp
 </p>
 </br>
 
-<h3 align="center"><b>✍🏻 Certifications</b></h3>
-</br>
 <p align="center">
+  <a href="https://www.credly.com/badges/2adb66e8-c9ff-4364-81d9-0a3a09804f0d/public_url" target="_blank">
+    <img src="https://images.credly.com/size/340x340/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="150" height="150" alt="CKA: Certified Kubernetes Administrator" />
+  </a> &nbsp;
   <a href="https://www.credly.com/badges/814d1122-a6a3-45ed-9483-59f6466207ff/public_url" target="_blank">
     <img src="https://images.credly.com/size/340x340/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="150" height="150" alt="AWS Certified Solutions Architect Associate" />
   </a>
