@@ -22,6 +22,8 @@
 </p>
 </br>
 
+<h3 align="center"><b>✍🏻 Certifications</b></h3>
+</br>
 <p align="center">
   <a href="https://www.credly.com/badges/2adb66e8-c9ff-4364-81d9-0a3a09804f0d/public_url" target="_blank">
     <img src="https://images.credly.com/size/340x340/images/8b8ed108-e77d-4396-ac59-2504583b9d54/cka_from_cncfsite__281_29.png" width="150" height="150" alt="CKA: Certified Kubernetes Administrator" />
